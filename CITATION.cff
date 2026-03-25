@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "ServiceMatch-TS-HBS: Sustainable Service Composition on Digital Platforms"
+type: software
+license: MIT
+authors:
+  - family-names: "You"
+    given-names: "Jiapeng"
+  - family-names: "Jiang"
+    given-names: "Hongwei"
+  - family-names: "Xu"
+    given-names: "Jiahao"
+  - family-names: "Ming"
+    given-names: "Xinguo"
+  - family-names: "Sun"
+    given-names: "Poly Z.H."
+preferred-citation:
+  type: article
+  title: "Sustainable Service Composition on Digital Platforms: An Interactive Approach with Provider Synergies"
+  authors:
+    - family-names: "You"
+      given-names: "Jiapeng"
+    - family-names: "Jiang"
+      given-names: "Hongwei"
+    - family-names: "Xu"
+      given-names: "Jiahao"
+    - family-names: "Ming"
+      given-names: "Xinguo"
+    - family-names: "Sun"
+      given-names: "Poly Z.H."
+  year: 2026
